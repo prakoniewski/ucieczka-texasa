@@ -1,0 +1,14 @@
+Ucieczka Texasa – źródła i licencje
+Mapa: © autorzy OpenStreetMap, ODbL (openstreetmap.org/copyright). Część ścieżek leśnych, płoty i drzewa przy ulicach są dodane.
+Postacie, animacje i siatka bazowa psa: Microsoft Rocketbox, MIT, Copyright (c) 2020 Microsoft.
+Auta: Daniel Zhabotinsky (sketchfab.com/DanielZhabotinsky), CC BY 4.0 (creativecommons.org/licenses/by/4.0/): "Ace '11", "Milano '95", "Sigil '07", "Asti Stradale '89", "Kiri '10", "Urban '10", "Shvan '92", "LCT 3000 '07". Zmiany: usunięte wnętrza i znaczki, uproszczone wersje dalekie, wspólny atlas tekstur, własne tablice rejestracyjne i kolory. Cztery ostatnie modele w wersji uproszczonej z projektu nuclear-harbor.
+Budynki: modele własne wykonane w kodzie, wzorowane na wyglądzie prawdziwych miejsc w Orzeszu; położenie wieży ciśnień, sklepy i szyldy są przybliżone lub zmyślone.
+Drzewa i kora: ez-tree, MIT, Copyright (c) 2024 Daniel Greenheck.
+Trawa: ambientCG Ground037 (CC0). Asfalt i światło nieba: Poly Haven (CC0). Żwir: Babylon.js Assets (CC BY 4.0). Cegła: three.js (MIT).
+Liście i kolory sierści Texasa: zdjęcia właściciela gry. Silnik: three.js (MIT). Cieniowanie otoczenia: N8AO (CC0).
+
+MIT License: Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+qrcode-generator 2.0.4 (vendor/qrcode.js) – MIT License, Copyright (c) 2009 Kazuhiko Arase
+jsQR 1.4.0 (vendor/jsqr.js) – Apache License 2.0, Copyright Cosmo Wolfe
+three.js 0.170.0 (vendor/three) – MIT License, Copyright 2010-2024 three.js authors
