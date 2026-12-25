@@ -15,3 +15,7 @@ three.js 0.170.0 (vendor/three) – MIT License, Copyright 2010-2024 three.js au
 
 Szczekanie (voice.b64.json) – głos Texasa z filmu właściciela gry
 Warczenie (voice.b64.json) – "Dog Growling Snarling Grumbling", qubodup, freesound.org/s/122183, CC0
+
+Głosy ludzi (say_pl.b64.json, say_en.b64.json) – synteza mowy Piper (VITS)
+  polskie: darkman, gosia (github.com/OHF-Voice/voice-datasets) i mc_speech – zbiory na licencji CC0
+  angielskie: LibriTTS-R (openslr.org/141), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ (wypowiedzi wygenerowane, zmieniona wysokość i barwa)
